@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T10:42:41.978717+00:00",
-  "total": 81,
+  "last_updated": "2026-11-29T10:46:51.212766+00:00",
+  "total": 79,
   "posts": [
     {
       "id": "6cfef6f0212e",
@@ -1091,20 +1091,6 @@
       "category": "Content & Campaigns",
       "key_insight": "I\u2019ve been using Claude pretty heavily for the past six months, primarily for my real estate development business",
       "fetched_at": "2026-09-01T07:55:14.615409+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "f01fca03bf92",
-      "title": "What's the best email tool to use with Claude?",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1w31sm2/whats_the_best_email_tool_to_use_with_claude/",
-      "summary": "Anyone got recommendations for the best email tool to plug into Claude Code to do email marketing and my transactional emails too? There are some email APIs that seem most commonly recco&#39;d by Claude but I want to do newsletters too, but don&#39;t want to waste time in some tool UI. &#32; submitted by &#32; /u/Legitimate_Editor437 [link] &#32; [comments]",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-08-31T03:16:01+00:00",
-      "category": "Content & Campaigns",
-      "key_insight": "What's the best email tool to use with Claude?.",
-      "fetched_at": "2026-08-31T08:47:17.827434+00:00",
       "skip": false,
       "is_featured": false
     }
