@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T11:59:59.446553+00:00",
-  "total": 78,
+  "last_updated": "2026-12-01T19:41:05.562444+00:00",
+  "total": 76,
   "posts": [
     {
       "id": "6cfef6f0212e",
@@ -1049,20 +1049,6 @@
       "category": "Automation & Workflows",
       "key_insight": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM - Salesforce.",
       "fetched_at": "2026-09-03T07:17:57.825102+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "811b7829ac6d",
-      "title": "Salesforce Q2 revenue jumps 11%, launches Claudeforce - No Jitter",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlBnVUpyeWFYRnYzc1pWbXdZUHdRRG9KVmhCOEloNEZvbTVkYW9VNFJTOXA4NlFQOEg2QWFPTTVoUWYwU29WVGlMVGpJTjNvZG1VdHg3ZGtabDBuczlrN1dTTVp1azYwd0diZ2FPQkxfd2Jlc19iLU9BUUx0aG5Ybjg1Y3pDU0xBbGQ0S3pqMTh6SmNqZkVBY01aXzRYZE0?oc=5",
-      "summary": "Salesforce Q2 revenue jumps 11%, launches Claudeforce No Jitter",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Fri, 28 Aug 2026 14:26:21 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce Q2 revenue jumps 11%, launches Claudeforce - No Jitter",
-      "fetched_at": "2026-09-02T07:14:04.725348+00:00",
       "skip": false,
       "is_featured": false
     }
