@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-01T19:41:05.562444+00:00",
+  "last_updated": "2026-12-03T00:49:30.397896+00:00",
   "total": 76,
   "posts": [
+    {
+      "id": "fb8fd2814757",
+      "title": "Show HN: Pump Up \u2013 Build agentic workflows to grow your startup",
+      "url": "https://pumpup.com",
+      "summary": "Hello HN! We\u2019re Leo and Mandeep, founders of Pump Up ( https:&#x2F;&#x2F;pumpup.com ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years, as the founders of companies like Kivo (YC S13) and Datapane. This time around, we wanted to automate as much of our company as possible. So we took the playbooks we used to manually run across product, analytics, sales, and marketing, and tried to implement them as agents. We initially tried to do this through chat agents like Claude, OpenClaw, and Grokbot, but got stuck in the same mess: scrolling through thousands of messages to find results, no visibility into hundreds of items in-flight, and trust in what was happening. At the time, we were consulting with a few growth stage start-ups, helping them built agents in their ops and GTM teams. They had the same problem: they\u2019d give 500 people Claude and end up with thousands of disparate chat ",
+      "source": "Hacker News",
+      "source_label": "Hacker News",
+      "date": "2026-12-02T18:12:40Z",
+      "category": "Automation & Workflows",
+      "key_insight": "We initially tried to do this through chat agents like Claude, OpenClaw, and Grokbot, but got stuck in the same mess: scrolling through thousands of messages to find results, no visibility into hundre",
+      "fetched_at": "2026-12-03T00:49:28.787117+00:00",
+      "skip": false,
+      "is_featured": true
+    },
     {
       "id": "6cfef6f0212e",
       "title": "Loopyah Launches AI-Driven Ads Manager Built on AWS and Claude to Optimize Event Ticket Sales - Macau Business",
@@ -336,7 +350,7 @@
       "key_insight": "How are you using Claude AI to automate your workflows or build something that would have been extremely difficult or impossible to achieve manually?",
       "fetched_at": "2026-10-23T07:48:02.851433+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "94ea207e379f",
@@ -1021,34 +1035,6 @@
       "category": "Ads & Performance Marketing",
       "key_insight": "I finally checked whether my Claude Code guardrails actually work.",
       "fetched_at": "2026-09-04T07:20:37.683411+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "03ee5e981db0",
-      "title": "Salesforce, Anthropic launch Claudeforce to integrate AI reasoning with CRM - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2cxd1hWOElQRWxBU1NYTlBkeHNHa1pnOHRPbmNTZm1YQTB5bGx0ajZJSXU5dXBZQ0YzdmkzUnRmdUtleWNTc1FaNjlnQWF1MVNxZnpmZ3VnaG9TdC1UN3NVb0xnOUFvX2pRbU9HRXdtSkREcVdFRGQzMGJQWEtoZ2l1VkxwWnN3cnVGa0o0SGFxVk1TZGJNMDdsZERqbUUwcVJraXYtdzBqUFo0UWg2eXZLOA?oc=5",
-      "summary": "Salesforce, Anthropic launch Claudeforce to integrate AI reasoning with CRM scanx.trade",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce, Anthropic launch Claudeforce to integrate AI reasoning with CRM - scanx.trade.",
-      "fetched_at": "2026-09-03T07:17:57.825678+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "40e02dbf60b2",
-      "title": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM - Salesforce",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWZkZ3FYb3FmZGRKS09CVlB5d2dfX1JaNWczWTVaYU90em81cGFLN2FUVW1RRDBwLWNNRW9wdl95VnFVa1o5RGdvOTR2QThoRkViTWNScVNvakRGZ3RWRXY3dmgyR2x4cjdFdVJEaDc0WWZ6ZDRza2dCYlJBLWd1THpITnIySVFRV1E0dVJ5MFlyQ29NbzZnT2ZSWE5nZFcwdm1pS2NPOWJ3VHc?oc=5",
-      "summary": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM Salesforce",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Thu, 27 Aug 2026 19:55:36 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM - Salesforce.",
-      "fetched_at": "2026-09-03T07:17:57.825102+00:00",
       "skip": false,
       "is_featured": false
     }
