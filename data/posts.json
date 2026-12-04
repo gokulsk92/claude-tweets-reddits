@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T00:49:30.397896+00:00",
-  "total": 76,
+  "last_updated": "2026-12-04T03:25:15.788949+00:00",
+  "total": 74,
   "posts": [
     {
       "id": "fb8fd2814757",
@@ -1007,34 +1007,6 @@
       "category": "Ads & Performance Marketing",
       "key_insight": "It\u2019s plain markdown skill files, built with Claude Code, and it\u2019s free and MIT",
       "fetched_at": "2026-09-05T07:02:12.010204+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "a14f3ea51b6c",
-      "title": "Salesforce (CRM) Launches Claudeforce As AI Sales Automation Moves Deeper Into Workflows - simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTdzSUpKNXZoMmR2Z1JTQnBSLUxXTnRVREVtYXluZElWNDk5ZHpCcENadVZxUXdxd2F1NE54bVo2bk5XdTdCTmJPbHZXOWYzZGJTMzY5VjJiZ1g5VUJDclRUUzhQaUg1WjJZVGlCSnlTZlQxMWY5UlR4RlBnTXItRGNqdFpKQmxBcmhHN1UzNG1PeUppZElKSV8zNWhtVDFnS2RIREJZY3JXYmkxcU8xSWY1LUlpcUJ0RWYyMGFfdDNrcDBW0gHKAUFVX3lxTE1BZHA5MDZ0eUtTZ3NxdEFDQU4xQmhSQjRTVTg4V2tOX0N2QVJvMXNWaEctNDlhOWpVZzhad0h2OVJ2d3c3TDgzTjdPMUxlWFBNVm95S1RpU29ZRjZWbkZvOG9PdThjbkRQWUphSmVoTXd4TXVIY1h3N1ZTT21TbEFaem16enU4dkp4d0Vva2hZU1VwQXY3TmlrbXFmUlpTOGFCakZiamNRcVl1OFFETVFaQzFDanRkUjVZbjlLRHctVDNWWXFWRC1vX1E?oc=5",
-      "summary": "Salesforce (CRM) Launches Claudeforce As AI Sales Automation Moves Deeper Into Workflows simplywall.st",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Thu, 27 Aug 2026 20:17:02 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce (CRM) Launches Claudeforce As AI Sales Automation Moves Deeper Into Workflows - simplywall.st.",
-      "fetched_at": "2026-09-04T07:20:40.042327+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "85f25e0c2bd5",
-      "title": "I finally checked whether my Claude Code guardrails actually work. Four of them had been doing nothing for weeks.",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1w6t7i8/i_finally_checked_whether_my_claude_code/",
-      "summary": "Not a developer. Medical background, working in the cultural sector. But I&#39;ve had Claude Code as my daily driver for about a year: two machines, a pile of custom hooks, a rules file the agents read at the start of every session. Over that year I kept adding guardrails. Hooks that block dangerous commands. Observation periods before letting new automation act on its own. Rules about verifying things before claiming they&#39;re done. Each one felt like progress. Then I actually went and checked them. Four were doing nothing. Not working poorly. Nothing, for weeks, while I went on assuming they had me covered. None of these seem specific to my setup, so here they are. 1. A redaction step that ran, exited 0, and changed nothing. Three times. I have a rule that credential values must never reach the conversation log, so reads of config files go through a redaction step. Three separate times over three months, an API key ended up in the log anyway. First time: the redaction worked fine, ",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-09-04T03:41:31+00:00",
-      "category": "Ads & Performance Marketing",
-      "key_insight": "I finally checked whether my Claude Code guardrails actually work.",
-      "fetched_at": "2026-09-04T07:20:37.683411+00:00",
       "skip": false,
       "is_featured": false
     }
