@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T10:40:16.861667+00:00",
+  "last_updated": "2026-12-07T11:52:38.588861+00:00",
   "total": 70,
   "posts": [
     {
@@ -154,7 +154,7 @@
       "key_insight": "Using Claude Code for consulting, about 70% knowledge work and 30% small client tools: 50 threads, long-thread costs, status drift",
       "fetched_at": "2026-11-06T09:36:46.599271+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "f2127f3f2ca0",
@@ -168,7 +168,7 @@
       "key_insight": "How I built it with Claude Code Claude Code wrote a small C# helper that uses Windows UI Automation: it lists a window\u2019s buttons and boxes, reads a page\u2019s text in reading order, and clicks and types w",
       "fetched_at": "2026-11-06T09:36:46.598827+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "66fe35c62bde",
@@ -364,7 +364,7 @@
       "key_insight": "How are you using Claude AI to automate your workflows or build something that would have been extremely difficult or impossible to achieve manually?",
       "fetched_at": "2026-10-23T07:48:02.851433+00:00",
       "skip": false,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": "94ea207e379f",
@@ -728,7 +728,7 @@
       "key_insight": "AI pipeline for off-market real estate deals (1\u201320 units) with Claude Code: stuck on incomplete data and login-walled sources (FIRST POST ON REDDIT LOL).",
       "fetched_at": "2026-10-03T08:24:21.904633+00:00",
       "skip": false,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": "e2fc7732b093",
@@ -965,20 +965,6 @@
       "category": "Automation & Workflows",
       "key_insight": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM - Salesforce.",
       "fetched_at": "2026-09-09T07:29:26.299490+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "70e677e07466",
-      "title": "Salesforce Puts Its CRM Inside Claude: Claudeforce Aims to Transform the Marketing Stack - portada-online.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTI4R04xU08ycm1OQkY4T2UzU2ktcG53bjdkeElaT0YxYm5xdnd0eHVibEtIbmFoQ0NpMEo0bWt5ZmNaWW5ReGZoRU9iMWhpYlo4clBjbU41WXJ6VzhKc0J0N2I1QVlpcjBCMEtsRTZLY3VocENMc2s4SFM0RllpUVhHTzJ3Ym1nWFBSV1psbm1SaU9lOVlJaQ?oc=5",
-      "summary": "Salesforce Puts Its CRM Inside Claude: Claudeforce Aims to Transform the Marketing Stack portada-online.com",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Tue, 08 Sep 2026 02:49:40 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce Puts Its CRM Inside Claude: Claudeforce Aims to Transform the Marketing Stack - portada-online.com.",
-      "fetched_at": "2026-09-08T07:20:58.007268+00:00",
       "skip": false,
       "is_featured": false
     }
