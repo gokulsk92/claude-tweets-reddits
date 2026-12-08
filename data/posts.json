@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T11:52:38.588861+00:00",
-  "total": 70,
+  "last_updated": "2026-12-08T13:31:26.718817+00:00",
+  "total": 69,
   "posts": [
     {
       "id": "5d0cf8f327d6",
@@ -951,20 +951,6 @@
       "category": "Automation & Workflows",
       "key_insight": "Matthew McConaughey Is Back Selling Salesforce \u2014 This Time With Anthropic's Claude As His Co-Star - TradingView.",
       "fetched_at": "2026-09-11T07:23:53.448066+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "8107a59d1c96",
-      "title": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM - Salesforce",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM1ZjTFRTdWptQ2dHcElBVy02Z01fVDRNV2JRMGNUbFNMQlpJcHk1RWI2T1Ewc2tROGxpMzg5bmRtT3VlSXd5eEhkNlFaa3JIbWNmY25jNlFPWldSdnZUN0NYSkNsQ0RnQXA4cVhkMVNtNkMtLXdleGFGNEk4R3JiLXIyQlFkcGlUaWg3RGxvOWNTc3R5VTlGTWc0eHhZQ0V2OThNRnVlbXhiaTg?oc=5",
-      "summary": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM Salesforce",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce and Anthropic Announce Claudeforce: The #1 AI Meets the #1 AI CRM - Salesforce.",
-      "fetched_at": "2026-09-09T07:29:26.299490+00:00",
       "skip": false,
       "is_featured": false
     }
