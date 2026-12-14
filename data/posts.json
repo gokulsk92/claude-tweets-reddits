@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-13T16:22:30.162223+00:00",
+  "last_updated": "2026-12-14T17:48:32.145094+00:00",
   "total": 66,
   "posts": [
+    {
+      "id": "473dfeb8d0b4",
+      "title": "Supermetrics Advances Marketing AI from Analysis to Approved Campaign Action Through Claude - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnZWWm5WYThIT1BkYjNoclM5eWlFX3k3eWFzVmtLUXJJRlNScTh4YUZQU1hjaHo4cUZNbFExLUg3MnVyd1VpNGNjLWFyYVllZW9ONkE3NzVEWHNZSVpSNVMzTUZmTHBZeVVsdzhwc0h5SVlCOHJuNmx2b29EQ0tCcVZ4NDNQTDRtWTNRdHhkbC1GaUNRYnR6QnY3d2dYdVpNWUVUNDZ2cU96bFBsQy16Uw?oc=5",
+      "summary": "Supermetrics Advances Marketing AI from Analysis to Approved Campaign Action Through Claude Yahoo Finance",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "category": "Content & Campaigns",
+      "key_insight": "Supermetrics Advances Marketing AI from Analysis to Approved Campaign Action Through Claude - Yahoo Finance.",
+      "fetched_at": "2026-12-14T17:48:24.187868+00:00",
+      "skip": false,
+      "is_featured": false
+    },
     {
       "id": "5d0cf8f327d6",
       "title": "The new Claude Opus 5.5 has already become the highest-rated AI on the market - Marketing4eCommerce",
@@ -895,20 +909,6 @@
       "category": "Content & Campaigns",
       "key_insight": "Conversational Marketing Connectors: Constant Contact Builds Campaigns Directly in Claude - Trend Hunter.",
       "fetched_at": "2026-09-17T07:53:09.794975+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "21b24fc9839e",
-      "title": "I stopped giving Claude bigger Shopify prompts. A versioned \u201cStore Brain\u201d worked better.",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wgiis2/i_stopped_giving_claude_bigger_shopify_prompts_a/",
-      "summary": "I work with Shopify stores and have been testing how far Claude can go beyond copywriting and code into recurring operator work. My first approach was the obvious one: upload the brand documents paste in reports add a very long Project instruction keep using the same chat so Claude \u201cremembers\u201d It worked until the context became stale. Claude would remember an old promotion, miss a new inventory constraint, mix approved claims with draft copy, or optimize for revenue without knowing that the bestselling product had weak margin. The fix was not a bigger prompt. It was separating maintained business context from live store data . The structure We now keep a small, versioned \u201cStore Brain\u201d repository: AGENTS.md brand/ positioning.md voice.md catalog/ product-economics.md merchandising-rules.md customers/ language.md objections.md operations/ constraints.md growth/ experiments.md calendar.md safety/ approval-rules.md shopify-data-map.md This repository does not copy the whole store into mark",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-09-14T22:39:31+00:00",
-      "category": "Content & Campaigns",
-      "key_insight": "I stopped giving Claude bigger Shopify prompts.",
-      "fetched_at": "2026-09-15T07:55:56.899657+00:00",
       "skip": false,
       "is_featured": false
     }
