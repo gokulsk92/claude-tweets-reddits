@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-17T08:41:39.946463+00:00",
-  "total": 65,
+  "last_updated": "2026-12-18T08:35:55.784082+00:00",
+  "total": 64,
   "posts": [
+    {
+      "id": "422be466a79f",
+      "title": "Magister Marketing Adds Meta Ads Connector for Claude and ChatGPT - The Desert Sun",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa19qUWY5eWxxeEoycHBlNTBfc3IxSnRWWXJsN1dKQ29uUEg4aFczV0VidUN2NkF6QWUyYkJjNmtwUDNCRjdVT00wNkZhMGU5ckowR2gwX2FUWU5lVTkzdXRGbC04OTBoWVNYb1NISUF4MGNaWXNod0xZck9rLTBZbUNhLTQxNUNtVkJzbmVVQ3RLOWlmeGtDNjZnTE5XRjNXMFVONWh1eU55RkVZcXFCelJxRFhzSDJ1VXl3?oc=5",
+      "summary": "Magister Marketing Adds Meta Ads Connector for Claude and ChatGPT The Desert Sun",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "category": "Ads & Performance Marketing",
+      "key_insight": "Magister Marketing Adds Meta Ads Connector for Claude and ChatGPT - The Desert Sun.",
+      "fetched_at": "2026-12-18T08:35:52.106110+00:00",
+      "skip": false,
+      "is_featured": false
+    },
     {
       "id": "3b0a05c07599",
       "title": "Salesforce Expands Claude Integration to Boost Marketing and Revenue Teams - Small Business Trends",
@@ -867,20 +881,6 @@
       "category": "Automation & Workflows",
       "key_insight": "Three ways I had Claude aim clicks, and why all three failed.",
       "fetched_at": "2026-09-22T07:51:01.005725+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "effa0db12acd",
-      "title": "How do you handle tool sprawl and untrusted scripts when building with Claude Code and custom agents?",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wkbafd/how_do_you_handle_tool_sprawl_and_untrusted/",
-      "summary": "When using Claude Code and custom autonomous agent pipelines with terminal execution, adding third-party tools, scripts, and custom skills quickly leads to two friction points: Context Attention Degradation: As you register dozens of custom commands or third-party tools, the tool definitions eat up context tokens and degrade the model&#39;s accuracy in picking the right tool. Local Execution Exposure: Tools in coding agents run with full filesystem and terminal permissions. Running community tool scripts without inspecting AST or patterns for environment credential harvesting ( .env , API keys) or malicious subshells is a real vulnerability. To address this in our own autonomous agent workflows, we built Skill Installer (an open-source, 3-stage verification pipeline for agent tools and skills): 1. Semantic Redundancy Gate: Checks if an incoming tool or skill duplicates functionality you already have ( 80% overlap), preventing prompt bloat before it enters the environment. 2. Pre-flight",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-09-19T03:39:01+00:00",
-      "category": "Ads & Performance Marketing",
-      "key_insight": "When using Claude Code and custom autonomous agent pipelines with terminal execution, adding third-party tools, scripts, and custom skills quickly leads to two friction points: Context Attention Degra",
-      "fetched_at": "2026-09-19T07:27:18.644133+00:00",
       "skip": false,
       "is_featured": false
     }
