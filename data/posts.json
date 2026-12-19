@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-18T08:35:55.784082+00:00",
+  "last_updated": "2026-12-19T08:17:12.994326+00:00",
   "total": 64,
   "posts": [
+    {
+      "id": "224804f30f22",
+      "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYzQzUUdVRHA3LThNQnV2a0ZhT2NTeFMtSHdSY3FFUkRMYllmUlZQQ2hQZGFNLTlJSVhqYU8wbWpQcTgzT3VOdk9QVWNDOVhFSzAwa1BCUzN0RFJzVlB1cmxxTWhtemVqRW5KX3cya0tyWGNWUGxieW1Ic3dNT1hJeXpSOThES2tLS0RVSE1KbFRUX3RnM3B1Zk93Z2VObFY4TDN1clUyMEFKRU1yUGZHSFUyWElhcUExcWtDQ3dJR1BidnZQb2VKTTVLSWJfSkQ0ZzNGQURqcmJ2QjN6Y2hmaF8ya0VSR1RvNXh3MEt3?oc=5",
+      "summary": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce Detroit Free Press",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Fri, 18 Dec 2026 11:58:03 GMT",
+      "category": "Automation & Workflows",
+      "key_insight": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Detroit Free Press",
+      "fetched_at": "2026-12-19T08:17:05.928388+00:00",
+      "skip": false,
+      "is_featured": true
+    },
     {
       "id": "422be466a79f",
       "title": "Magister Marketing Adds Meta Ads Connector for Claude and ChatGPT - The Desert Sun",
@@ -784,7 +798,7 @@
       "key_insight": "AI pipeline for off-market real estate deals (1\u201320 units) with Claude Code: stuck on incomplete data and login-walled sources (FIRST POST ON REDDIT LOL).",
       "fetched_at": "2026-10-03T08:24:21.904633+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "e2fc7732b093",
