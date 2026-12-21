@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-20T08:32:26.860352+00:00",
-  "total": 65,
+  "last_updated": "2026-12-21T09:21:52.889125+00:00",
+  "total": 66,
   "posts": [
+    {
+      "id": "6a7b47b5627b",
+      "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Daytona Beach News-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPV2NZVWdaS2RKRVBPR2NlVHloQi1WeDV0bmwyaDV3YmM4cWFhM0FKNm5hVWtjU1NrTW80c29tckdtcWFGQkpOb2ZCQ0U4MzBLekxsVml6Q0VIRzRTMzNHb05jQUxDVXJvUGd4eEFYTy1aeTJXTXlzY0JJQ3JWYzhzLThEWVhpSlVEY3JQODFfYUNyODc2M001N3pTQ1VzVnBMZFFJTFNaLXJsYXJYMERuek41bDJLOXN6MDMyNXJudXhPYlgzY2VVWUp1SFpmcTJhT2VCakRub1BMQ3dwS204LV9RMUlnbVNQaVVrcVpOUVV1c3d5cjhfaXQ1Rkdzb2c?oc=5",
+      "summary": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce Daytona Beach News-Journal",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Fri, 18 Dec 2026 11:54:07 GMT",
+      "category": "Automation & Workflows",
+      "key_insight": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Daytona Beach News-Journal.",
+      "fetched_at": "2026-12-21T09:21:48.281818+00:00",
+      "skip": false,
+      "is_featured": false
+    },
     {
       "id": "70668316f158",
       "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Milwaukee Journal Sentinel",
@@ -895,20 +909,6 @@
       "category": "Ads & Performance Marketing",
       "key_insight": "I built a Google Ads connector for Claude that never touches your campaigns.",
       "fetched_at": "2026-09-25T08:02:54.214913+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "f4ae81e2bccd",
-      "title": "Three ways I had Claude aim clicks, and why all three failed",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wn2rvw/three_ways_i_had_claude_aim_clicks_and_why_all/",
-      "summary": "I use Claude to drive two kinds of automation: a test runner that taps through a mobile game build, and the browser session I post from. The step that kept breaking was the same in both. Where to click. First it clicked off the logs: the log said the next screen was up, it tapped, and the screen hadn&#39;t changed yet. Five runs in a row, same spot. So I had it compute coordinates from the DOM right before each click. Those drifted. Screenshot width and viewport width didn&#39;t match, and one click landed in the feed&#39;s inline composer behind the modal. Then it aimed at the button label in a screenshot, but the label and the actual hit area weren&#39;t in the same place. Five taps, nothing. All three were the model guessing a point. The README for browser-use&#39;s jev-ultrafast (most-starred new repo on GitHub this September) goes the other way. Every clickable element becomes a row in a numbered table, and the model picks an operation and a row number. That&#39;s it. Model output",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-09-22T07:31:36+00:00",
-      "category": "Automation & Workflows",
-      "key_insight": "Three ways I had Claude aim clicks, and why all three failed.",
-      "fetched_at": "2026-09-22T07:51:01.005725+00:00",
       "skip": false,
       "is_featured": false
     }
