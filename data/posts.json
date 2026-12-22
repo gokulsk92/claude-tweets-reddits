@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-21T09:21:52.889125+00:00",
+  "last_updated": "2026-12-22T09:19:51.917954+00:00",
   "total": 66,
   "posts": [
+    {
+      "id": "78e56f41f43f",
+      "title": "Salesforce had a 'Claude plan' to raise revenue and prove that AI will not hurt the company's revenues, b - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOcmpfdG1iM1RqOXBsZTdqWHIzOFhUd0E2SGNVclpQdHVuakhONEVxMzVBX0FOaEp1MGtVOWtuZzl2aWhQUlEzdXB2SEhpNk5jMDRqcEs1NU1LUUdFLU1DaUxZMDctTFRaTGJhR1FlWFFfUXNnNGMySnJtSnpPdENIcFowcG5DOUVGYVVQMXRVOC1HTGVMODZKME5rQVE5dHZITmpXdGY0dnhncHJkU0hhd0RCelItS2FvZXVSNWxDR3M3eVRNei11NEh4b1MyWktqSFEzV25PUXFYanJBcmVtLS1NMFZGMFdjRWRGTDhlVVZyU214UXNSRC1raEw1V2N4X29ZT2FLLXRkWHVPMUpsdGoxQXIwRFdVZXdTZkl2VzVXZnU5MTVUQmhfT1V3RTFOOTRWNmJZaGVTcFlycnpYODNvcjUzcTI5RmYySHlFYy1lTlJMQXFIVlhBT25uUmZ5T2gyTWNyV01YS052WjFGRWJ2SWc5ckMxYlR1cHlveW5HeWtDNGZIeEUweEdDQ0pjSGhRbExRalB5ZXllVXkyb3ZEX216R09CUWlQZkpEYjZiekpoRHBOTmFrNFpSaVo10gHGA0FVX3lxTE5jTkJLNW4zelp3eE5WNHVwMk1KUm9KbGlLTmxOUXNOVWQ2MWg3WlFUaXV0N250dFFObzhTQW9aajJ2anctUUhpUW9sUTBLYUl2XzFIWUVvYzQ1T3pqYWpsdk5NVUhOSjZMZUpFMmpBZlhDOGJfaVBSeFdCcXE0Ml9OWFhVbi15SEs5ejJ6b1VPTFFFZk9KcGJoS1FGa0p2WmhPVTg0NUZVZy1ycnpiZzBOaUNBU0J3Vml3bVFrZF9DRXpVdHh4TXY3d0l0R0J0QXlCdkV2cXB4NWJpNlBEZzdncHFBRUhFRXZzT05ramRCdE82aWtGTHBQQTBXLXphazU5NGZNNnQ1WlVyTDhva2lieVZMOEJ0RHRWY053eTBaVnl0cjUyS2FwbE1Md1l1V3RyZUlxVUplSnNvMTFJUm9Da2ZRQkhiX1cxVkNfOEJUbTFCbkRqVjJIdHFHem1GOVFmb29YOFBwTDJFQUp3MFVFamFyTkZhOTRUeFQ4UGdXS05jc3NTUVRTZ1NEOTJXc2hpM2FfREZ6Xy1lcml4NFpPb1J6S1lwdXJ1ZEhVZ2FnWGZqb1pZdHQxaTZHbTAtaU43SVlQMWc?oc=5",
+      "summary": "Salesforce had a 'Claude plan' to raise revenue and prove that AI will not hurt the company's revenues, b The Times of India",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Mon, 21 Dec 2026 13:07:00 GMT",
+      "category": "Automation & Workflows",
+      "key_insight": "Salesforce had a 'Claude plan' to raise revenue and prove that AI will not hurt the company's revenues, b - The Times of India.",
+      "fetched_at": "2026-12-22T09:19:47.605107+00:00",
+      "skip": false,
+      "is_featured": false
+    },
     {
       "id": "6a7b47b5627b",
       "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Daytona Beach News-Journal",
@@ -154,7 +168,7 @@
       "key_insight": "How Anthropic increased downloads of Claude by 300% in seven days - Marketing Week",
       "fetched_at": "2026-11-20T10:15:25.261380+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "2b01e79266ab",
@@ -826,7 +840,7 @@
       "key_insight": "AI pipeline for off-market real estate deals (1\u201320 units) with Claude Code: stuck on incomplete data and login-walled sources (FIRST POST ON REDDIT LOL).",
       "fetched_at": "2026-10-03T08:24:21.904633+00:00",
       "skip": false,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": "e2fc7732b093",
