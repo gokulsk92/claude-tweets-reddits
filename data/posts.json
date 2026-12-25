@@ -1,7 +1,35 @@
 {
-  "last_updated": "2026-12-24T09:06:07.506438+00:00",
+  "last_updated": "2026-12-25T09:18:09.849031+00:00",
   "total": 66,
   "posts": [
+    {
+      "id": "f33c717bf584",
+      "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Canton Repository",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcldNODN5WkJycXdjRUIxdmlHbERwZm5OUjJvNUVNdy1KT2dvOHRhWmZTRGlhdzBjNmNQRFFPZFRGT3pNTDhBOU9mSUNBS2dESkxVNmZqRUUwZmFZbFh4c1laZnZUVHFrMEIyRm8yMU5YNU9nd3diZ3Q1OHFDTGdyUEd0azVXU00wOV93WTd3ZWRoc2E3VEQ4em9lclc4Q2RZVk44STdMeEg1NW5KUXhIdklZT3FwdXRHeDJCV0xzS3I4djlESmx5VE9lZkdpZ3dyVE1rYWJZeHpXcEZOUzl6UHU3NTRQYWdjakdGenp5LWtBLU0?oc=5",
+      "summary": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce Canton Repository",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Fri, 18 Dec 2026 11:53:16 GMT",
+      "category": "Automation & Workflows",
+      "key_insight": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Canton Repository.",
+      "fetched_at": "2026-12-25T09:18:05.431896+00:00",
+      "skip": false,
+      "is_featured": false
+    },
+    {
+      "id": "537221cfba9a",
+      "title": "What Are Claude Skills? Use Cases Across Marketing, Finance, Sales, Ops & HR - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2aXJsanVKeHl6eTB0Z3ljUWJTZWZWa29TaGVNVG1WcTY4VkFoM0RsbFUyb2lycDduR2dldFAwZ0FDVmk3QURHRW12YzB5Wm9fNFVVaWVfLVhuWmRnWDEzNzlsZHRFdGc?oc=5",
+      "summary": "What Are Claude Skills? Use Cases Across Marketing, Finance, Sales, Ops & HR The Economic Times",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Thu, 24 Dec 2026 04:14:17 GMT",
+      "category": "Content & Campaigns",
+      "key_insight": "What Are Claude Skills?",
+      "fetched_at": "2026-12-25T09:18:05.080692+00:00",
+      "skip": false,
+      "is_featured": true
+    },
     {
       "id": "78e56f41f43f",
       "title": "Salesforce had a 'Claude plan' to raise revenue and prove that AI will not hurt the company's revenues, b - The Times of India",
@@ -84,7 +112,7 @@
       "key_insight": "Salesforce Expands Claude Integration to Boost Marketing and Revenue Teams - Small Business Trends.",
       "fetched_at": "2026-12-17T08:41:35.496901+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "f53d00aa92a7",
