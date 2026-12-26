@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-25T09:18:09.849031+00:00",
-  "total": 66,
+  "last_updated": "2026-12-26T08:53:02.615356+00:00",
+  "total": 67,
   "posts": [
+    {
+      "id": "e2b29d168a15",
+      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available - Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3A3MVJQNVpPa2gtSWpaczVXcDRveG5XVVhtNkJoQ1MxakJ5NzZvM3ZILTM1eElDVEF3SVVkTGNSUXEtR0prTXEwUF83YUZqSHhJc2QweDJhT0s3bjFydWxHLW9taGlpV2ZvTVlYcnpvVHlmaXVGdVdoa1FuN2wwZkdpaw?oc=5",
+      "summary": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available Salesforce",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "category": "Automation & Workflows",
+      "key_insight": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available - Salesforce.",
+      "fetched_at": "2026-12-26T08:52:58.431527+00:00",
+      "skip": false,
+      "is_featured": false
+    },
     {
       "id": "f33c717bf584",
       "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Canton Repository",
