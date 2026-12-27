@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T08:53:02.615356+00:00",
+  "last_updated": "2026-12-27T09:09:04.539594+00:00",
   "total": 67,
   "posts": [
     {
@@ -14,7 +14,7 @@
       "key_insight": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available - Salesforce.",
       "fetched_at": "2026-12-26T08:52:58.431527+00:00",
       "skip": false,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": "f33c717bf584",
@@ -98,7 +98,7 @@
       "key_insight": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce - Detroit Free Press",
       "fetched_at": "2026-12-19T08:17:05.928388+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "422be466a79f",
@@ -923,20 +923,6 @@
       "category": "Automation & Workflows",
       "key_insight": "Claude Code makes building easy.",
       "fetched_at": "2026-09-29T08:49:26.953420+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "08c7ff28d741",
-      "title": "I run a solar company and built a Claude-powered operator that works in the field with me. Four tests on a real inverter swap (customer data redacted).",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ws5d7g/i_run_a_solar_company_and_built_a_claudepowered/",
-      "summary": "Builder here, so take it with that in mind. I&#39;m a one-person solar contractor in New Hampshire. Over the last year I built the platform my company runs on: CRM, mailbox, documents, books, and an AI operator called Harvey that has tools into all of it. Chat runs on Claude (bring-your-own-key, the user picks the provider). Voice runs on a separate pipeline (Deepgram&#39;s voice agent with Grok doing the reasoning), because I wanted the voice loop to be fast enough to use with a screwdriver in my other hand. The video is four field tests on a real service call: recall the case and the email he sent that morning, situational awareness, dictation of a serial number into the project log, and reading a spec sheet out of the CRM while I fill in the nameplate. Things that mattered more than I expected: Skills live in markdown files, not code. Every behavioral rule Harvey has is a .md file loaded by role. Changing his behavior is a text edit and an eval run, not a build. Tool permissions are",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-09-28T04:51:12+00:00",
-      "category": "ABM & Pipeline",
-      "key_insight": "I run a solar company and built a Claude-powered operator that works in the field with me.",
-      "fetched_at": "2026-09-28T08:51:02.706147+00:00",
       "skip": false,
       "is_featured": false
     }
