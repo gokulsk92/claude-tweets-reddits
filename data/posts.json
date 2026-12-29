@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-28T10:05:33.536907+00:00",
-  "total": 66,
+  "last_updated": "2026-12-29T09:50:09.261159+00:00",
+  "total": 65,
   "posts": [
+    {
+      "id": "d10ffd639114",
+      "title": "How Businesses Can Use Claude AI for Workflow Automation - Analytics Insight",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2Q2eG1fU2l2bGFzYVhGWkFjLWpwd1c2X19sdFI1aGZ2VDBraEFOb21BT2JaSERxeXo2RjR0c0VoTFRSUXJ5b2NrZWJDSnBSem1TQWVmTVdGWFhPLXo1N1hLUjl6SHNBRjExa1dUY2Y2YWNoOWZoMFZlWEVpWFNZR09IWkowSjdvbmdRdm1ZVkNpWEluRVpNR1dyMzhXdlBzdXlFRFk2bUNYTmRPNjdFT015UdIBwAFBVV95cUxOTkhRUzJZU3ZCVVFfZXdzYXRfV3BRblFfOWRwTDRzWGFPTm9uTFRNX2N4c0RjUDlzSHhYcWs3SWhqTE9tOVo5b3R3QnExd0ZvMmlvQjZQZVNnQ01QNkdsckhvZEFhTmtxazQzTGtXZUpRS3pBTGktYjVwRi1PVmV0TXBEV21pZ1NCTV9uRVFZWWxBdm14YTc1Nm9XT3FHSHZIdVp2Q01JZlY5MUtfVlpEMk53VTFDVmJ4cF9KdjE5ZC0?oc=5",
+      "summary": "How Businesses Can Use Claude AI for Workflow Automation Analytics Insight",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Tue, 29 Dec 2026 03:00:00 GMT",
+      "category": "Automation & Workflows",
+      "key_insight": "How Businesses Can Use Claude AI for Workflow Automation - Analytics Insight.",
+      "fetched_at": "2026-12-29T09:50:03.660823+00:00",
+      "skip": false,
+      "is_featured": true
+    },
     {
       "id": "e2b29d168a15",
       "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available - Salesforce",
@@ -14,7 +28,7 @@
       "key_insight": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available - Salesforce.",
       "fetched_at": "2026-12-26T08:52:58.431527+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "f33c717bf584",
@@ -883,20 +897,6 @@
       "fetched_at": "2026-10-03T08:24:21.904633+00:00",
       "skip": false,
       "is_featured": true
-    },
-    {
-      "id": "e2fc7732b093",
-      "title": "\u2018Our UI is just way better\u2019: Braze opens campaigns to ChatGPT, Claude, unleashes AI agents for 1-1 decisioning, campaign QA; says prompts alone can\u2019t manage marketing - mi-3.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGQ2M1pFRmlkVXB1NmZ2bFJwdVdVU1VSUTEyeTBfdmVoSGpfeWs3VUJmWnNudENtMVc2MXFRUVNINW90WmNvTEFMYUZ6RzJyVXJTZzBmb3licVFtenpTNHhONmlUOWRnN2VKUVE3MWhnY05VWkxYd2VqUDhTWkh4OXRYUTVvYTgxbnJWN2p0Rm01ZklQTjlEZ2kzWnB3dFBEVms1S3JPQWVGOW1JZ0JNZnFSSWdlNjZzX2lB?oc=5",
-      "summary": "\u2018Our UI is just way better\u2019: Braze opens campaigns to ChatGPT, Claude, unleashes AI agents for 1-1 decisioning, campaign QA; says prompts alone can\u2019t manage marketing mi-3.com.au",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Wed, 30 Sep 2026 03:02:46 GMT",
-      "category": "Content & Campaigns",
-      "key_insight": "\u2018Our UI is just way better\u2019: Braze opens campaigns to ChatGPT, Claude, unleashes AI agents for 1-1 decisioning, campaign QA; says prompts alone can\u2019t manage marketing - mi-3.com.au.",
-      "fetched_at": "2026-09-30T08:49:11.069682+00:00",
-      "skip": false,
-      "is_featured": false
     }
   ]
 }
