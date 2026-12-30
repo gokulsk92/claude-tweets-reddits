@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-29T09:50:09.261159+00:00",
+  "last_updated": "2026-12-30T09:41:15.319091+00:00",
   "total": 65,
   "posts": [
+    {
+      "id": "f140714c47d2",
+      "title": "38% of UK media agencies prioritise Claude as ChatGPT loses ground - Performance Marketing World",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFBudU5yZ2hqRUl3dHh6cFducGE2WXEtZUtQLVUtbTRQdHJNTVhJZHVDUXNDY29VNkpnTW1kbjJiRXNKY2cyMFNiaXBpLTRIS3ctRno4bGV2V0t6ZU8zcktLdmJwTUg3V2VkYzlEZEtMRFVhYUFxV0dKM05CbkxoS0FRWHRDbWN4RnUxeTZFRnRtak5NWGtfZlVIS0dNbzJNNWIzRVNvR0NNd0tfSmtLblZXaGZyU1pK?oc=5",
+      "summary": "38% of UK media agencies prioritise Claude as ChatGPT loses ground Performance Marketing World",
+      "source": "Google News",
+      "source_label": "Google News",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "category": "Ads & Performance Marketing",
+      "key_insight": "38% of UK media agencies prioritise Claude as ChatGPT loses ground - Performance Marketing World",
+      "fetched_at": "2026-12-30T09:41:11.813987+00:00",
+      "skip": false,
+      "is_featured": true
+    },
     {
       "id": "d10ffd639114",
       "title": "How Businesses Can Use Claude AI for Workflow Automation - Analytics Insight",
@@ -14,7 +28,7 @@
       "key_insight": "How Businesses Can Use Claude AI for Workflow Automation - Analytics Insight.",
       "fetched_at": "2026-12-29T09:50:03.660823+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "e2b29d168a15",
