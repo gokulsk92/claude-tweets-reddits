@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T09:42:08.167062+00:00",
+  "last_updated": "2027-01-01T09:59:26.473244+00:00",
   "total": 65,
   "posts": [
     {
@@ -28,7 +28,7 @@
       "key_insight": "How Businesses Can Use Claude AI for Workflow Automation - Analytics Insight.",
       "fetched_at": "2026-12-29T09:50:03.660823+00:00",
       "skip": false,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": "e2b29d168a15",
@@ -869,48 +869,6 @@
       "fetched_at": "2026-10-04T08:37:56.112486+00:00",
       "skip": false,
       "is_featured": false
-    },
-    {
-      "id": "43df690d5faa",
-      "title": "Salesforce AIforce Connects Claude and Slack to CRM Controls - quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWmJuc1c2T3FrOXpScnRxcW9nS1F6c2pNdmpVREJDUlk2Y2duOUdNY0FCeUdOWGxMTG56d01QOXhzZU42cUowWlhnMDgzMkFnVGZEZ25JZThlMzZHMVRRRzI2aWF3bm1jd00zUllJTTl4QzY5RkhZbnFGNldWY3hXMEdvenF4SUxGSjU3Y0hFM2hUUzYtcTlDTmpqVmFUVWN0dmRXV0lUT1puQ1REOUNv?oc=5",
-      "summary": "Salesforce AIforce Connects Claude and Slack to CRM Controls quasa.io",
-      "source": "Google News",
-      "source_label": "Google News",
-      "date": "Sun, 20 Sep 2026 17:34:00 GMT",
-      "category": "Automation & Workflows",
-      "key_insight": "Salesforce AIforce Connects Claude and Slack to CRM Controls - quasa.io.",
-      "fetched_at": "2026-10-03T08:24:24.613712+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "d93baf120a53",
-      "title": "Claude is basically doing my app marketing capture for me and eating all my usage \ud83d\ude02",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wwdyr0/claude_is_basically_doing_my_app_marketing/",
-      "summary": "I\u2019m currently using Claude to capture my app\u2019s features and flows, basically letting it record different interactions in the app and take clean UI still screenshots so I can reuse them later for marketing, App Store stuff, ads, website content, etc. Is this something other people do as well, or am I just being lazy and letting Claude do something I should probably be doing myself? \ud83d\ude02 Honestly though, it eats through my usage limit like crazy. It has hit my usage limit twice already, and it\u2019s around 90% done now. I\u2019ll probably need one more session when my usage resets to finish everything and then I can properly go through all the recordings and screenshots it captured. But overall I\u2019m actually really happy with Claude Opus 5.5. I\u2019ve been using it a lot for my app lately and I\u2019m genuinely impressed by what the model is capable of when you give it access to the project and let it properly inspect things and work through a task. It\u2019s kinda crazy watching it use the simulator, test differe",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-10-03T04:20:33+00:00",
-      "category": "Ads & Performance Marketing",
-      "key_insight": "I\u2019m currently using Claude to capture my app\u2019s features and flows, basically letting it record different interactions in the app and take clean UI still screenshots so I can reuse them later for marke",
-      "fetched_at": "2026-10-03T08:24:21.905471+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "a34f8598a047",
-      "title": "AI pipeline for off-market real estate deals (1\u201320 units) with Claude Code: stuck on incomplete data and login-walled sources (FIRST POST ON REDDIT LOL)",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wwf59r/ai_pipeline_for_offmarket_real_estate_deals_120/",
-      "summary": "Goal: find off-market deals (single-family up to 20-unit multifamily), pull the details into one list, score them, and get me to an offer fast. Most never reach public listing sites. Setup: a dedicated Gmail receives saved-search alerts and wholesaler emails. A Python worker reads each one: plain code splits multi-deal emails, a cheap Claude model extracts fields into fixed JSON (null when unknown), and plain code does all the math (separate single-family and multifamily scoring). Paid lookups only run after a cheap price check. Results go to Supabase, a Streamlit dashboard and email alerts. A shared Google Doc coordinates me, Claude Code and a second AI assistant. Problems : Emails are incomplete: most lack the street address, and many lack unit count and rents. About half my deals arrived with no address, so they can&#39;t be looked up or fully scored. The full details sit behind logins, and the platforms ban automated access. I&#39;m not automating it, so deals stall at needs info. ",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-10-03T05:29:04+00:00",
-      "category": "Ads & Performance Marketing",
-      "key_insight": "AI pipeline for off-market real estate deals (1\u201320 units) with Claude Code: stuck on incomplete data and login-walled sources (FIRST POST ON REDDIT LOL).",
-      "fetched_at": "2026-10-03T08:24:21.904633+00:00",
-      "skip": false,
-      "is_featured": true
     }
   ]
 }
