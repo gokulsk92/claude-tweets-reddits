@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T09:59:26.473244+00:00",
-  "total": 65,
+  "last_updated": "2027-01-02T09:27:04.622720+00:00",
+  "total": 62,
   "posts": [
     {
       "id": "f140714c47d2",
@@ -42,7 +42,7 @@
       "key_insight": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available - Salesforce.",
       "fetched_at": "2026-12-26T08:52:58.431527+00:00",
       "skip": false,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": "f33c717bf584",
@@ -70,7 +70,7 @@
       "key_insight": "What Are Claude Skills?",
       "fetched_at": "2026-12-25T09:18:05.080692+00:00",
       "skip": false,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": "78e56f41f43f",
@@ -853,20 +853,6 @@
       "category": "Ads & Performance Marketing",
       "key_insight": "Claude Code makes my short videos unattended: one headless run per video, auto mode for permissions, and a human approves every one.",
       "fetched_at": "2026-10-05T09:23:35.668779+00:00",
-      "skip": false,
-      "is_featured": false
-    },
-    {
-      "id": "6111f57d9b21",
-      "title": "How are tour operators using Claude AI to find safari clients?",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1wx5uni/how_are_tour_operators_using_claude_ai_to_find/",
-      "summary": "Curious how others are using Claude to find serious travel leads and turn enquiries into bookings. What prompts or workflows have worked best for you? &#32; submitted by &#32; /u/Expensive_Computer53 [link] &#32; [comments]",
-      "source": "Reddit",
-      "source_label": "r",
-      "date": "2026-10-04T03:44:36+00:00",
-      "category": "Ads & Performance Marketing",
-      "key_insight": "Curious how others are using Claude to find serious travel leads and turn enquiries into bookings",
-      "fetched_at": "2026-10-04T08:37:56.112486+00:00",
       "skip": false,
       "is_featured": false
     }
